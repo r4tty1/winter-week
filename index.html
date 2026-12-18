@@ -30,6 +30,8 @@
   .eyebrow{letter-spacing:.18em;text-transform:uppercase;font-size:.75rem;color:var(--gold);font-weight:600}
   h1{font-family:Fraunces,serif;font-weight:700;font-size:clamp(2.1rem,6vw,3.4rem);margin:.3em 0 .2em;line-height:1.1}
   header p{margin:0 auto;max-width:520px;color:#d6dcea}
+  header p.guests{margin-top:14px;display:inline-block;background:#ffffff1a;border:1px solid #c9a22766;color:#f3e3a6;padding:6px 14px;border-radius:99px;font-size:.9rem}
+  .guest{background:#fbf6e6;border-radius:10px;padding-left:10px !important;padding-right:10px}
   main{max-width:820px;margin:-40px auto 0;padding:0 16px 48px;position:relative}
   nav.days{
     display:flex;gap:8px;overflow-x:auto;padding:10px;background:var(--card);
@@ -78,6 +80,7 @@
   <div class="eyebrow">Family winter week · London</div>
   <h1>Our Winter Week</h1>
   <p>Friday 18 to Thursday 24 December. Big days and lazy days, with plenty of time together.</p>
+  <p class="guests">✈️ Rashad &amp; Nas from LA are staying with us 22–24 Dec</p>
 </header>
 
 <main>
@@ -130,8 +133,9 @@
   </section>
 
   <section class="day" id="d22">
-    <div class="dayhead"><h2>Museums &amp; Winter Wonderland</h2><span class="date">Tuesday 22 Dec</span><span class="tag big">Big day</span></div>
+    <div class="dayhead"><h2>Museums, Wonderland &amp; cousins arrive</h2><span class="date">Tuesday 22 Dec</span><span class="tag big">Big day</span></div>
     <ol class="stops">
+      <li class="guest"><div class="time">Today</div><div><div class="what">✈️ Rashad &amp; Nas arrive</div><div class="note">They're staying with us until Thursday. If they land in time, they can join us at Winter Wonderland.</div></div></li>
       <li><div class="time">10:00 am</div><div><div class="what">Natural History Museum</div><div class="note">It's free. Book a slot and arrive early to beat the queues.</div><a class="book" href="https://www.nhm.ac.uk/" target="_blank" rel="noopener">Book free slot ↗</a></div></li>
       <li><div class="time">12:30 pm</div><div><div class="what">Science Museum</div><div class="note">It's right next door. Wonderlab is brilliant for the youngest.</div></div></li>
       <li><div class="time">2:30 pm</div><div><div class="what">Halal lunch on Edgware Road</div><div class="note">Lebanese food on the way to Hyde Park.</div></div></li>
@@ -140,17 +144,19 @@
   </section>
 
   <section class="day" id="d23">
-    <div class="dayhead"><h2>Lights at Kew</h2><span class="date">Wednesday 23 Dec</span><span class="tag big">Evening out</span></div>
+    <div class="dayhead"><h2>Kew lights &amp; cousins' dinner</h2><span class="date">Wednesday 23 Dec</span><span class="tag big">Evening out</span></div>
     <ol class="stops">
       <li><div class="time">Morning</div><div><div class="what">Lazy morning</div><div class="note">Sleep in after a late night.</div></div></li>
-      <li><div class="time">1:30 pm</div><div><div class="what">Bowling</div><div class="note">An indoor plan in case it's cold or wet.</div></div></li>
-      <li><div class="time">5:00 pm</div><div><div class="what">Christmas at Kew light trail</div><div class="note">Allow about 2 hours to walk the trail and wrap up warm. Tickets sell out fast.</div><a class="book" href="https://www.kew.org/kew-gardens/whats-on/christmas" target="_blank" rel="noopener">Book tickets ↗</a></div></li>
+      <li><div class="time">1:30 pm</div><div><div class="what">Bowling with Rashad &amp; Nas</div><div class="note">An indoor plan in case it's cold or wet.</div></div></li>
+      <li><div class="time">4:20 pm</div><div><div class="what">Christmas at Kew light trail</div><div class="note">Take the earliest slot so we're back for dinner. Allow about 2 hours, wrap up warm, and get tickets for Rashad &amp; Nas too.</div><a class="book" href="https://www.kew.org/kew-gardens/whats-on/christmas" target="_blank" rel="noopener">Book tickets ↗</a></div></li>
+      <li class="guest"><div class="time">7:45 pm</div><div><div class="what">🍖 Dinner with Rashad &amp; Nas at Just Meat, Southgate</div><div class="note">An American smokehouse at 91 Chase Side, N14 5BU, open until 10 pm. Their last night with us before they fly, so book a big table.</div><a class="book" href="https://www.opentable.co.uk/s?term=Just%20Meat%20Smoke%20and%20BBQ%20Southgate" target="_blank" rel="noopener">Book table ↗</a></div></li>
     </ol>
   </section>
 
   <section class="day" id="d24">
     <div class="dayhead"><h2>City views &amp; home</h2><span class="date">Thursday 24 Dec</span><span class="tag easy">Half day</span></div>
     <ol class="stops">
+      <li class="guest"><div class="time">Today</div><div><div class="what">✈️ Rashad &amp; Nas fly home</div><div class="note">Say goodbye and help them get to the airport, then carry on with the day around their flight.</div></div></li>
       <li><div class="time">10:00 am</div><div><div class="what">Sky Garden</div><div class="note">It's free, but you have to book ahead. Great views over the City.</div><a class="book" href="https://skygarden.london/" target="_blank" rel="noopener">Book free slot ↗</a></div></li>
       <li><div class="time">11:30 am</div><div><div class="what">South Bank &amp; Tower Bridge walk</div><div class="note">A riverside stroll and a light lunch.</div></div></li>
       <li><div class="time">3:00 pm</div><div><div class="what">Head home early</div><div class="note">Christmas Eve means early closing and busy trains.</div></div></li>
@@ -161,7 +167,8 @@
   <div class="panel">
     <h3>Book before you go</h3>
     <ul>
-      <li><a href="https://www.kew.org/kew-gardens/whats-on/christmas" target="_blank" rel="noopener">Christmas at Kew</a>: Wed 23, evening slot</li>
+      <li><a href="https://www.kew.org/kew-gardens/whats-on/christmas" target="_blank" rel="noopener">Christmas at Kew</a>: Wed 23, 4:20 pm slot (+2 for Rashad &amp; Nas)</li>
+      <li><a href="https://www.opentable.co.uk/s?term=Just%20Meat%20Smoke%20and%20BBQ%20Southgate" target="_blank" rel="noopener">Just Meat, Southgate</a>: Wed 23, 7:45 pm (table for the family + 2)</li>
       <li><a href="https://www.wbstudiotour.co.uk/" target="_blank" rel="noopener">Harry Potter Studio Tour</a>: Mon 21, morning tour</li>
       <li><a href="https://hydeparkwinterwonderland.com/" target="_blank" rel="noopener">Winter Wonderland</a>: Tue 22, around 4 pm entry</li>
       <li><a href="https://www.alexandrapalace.com/" target="_blank" rel="noopener">Ally Pally skating</a>: Sat 19, early afternoon</li>
