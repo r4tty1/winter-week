@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Our Winter Week · 18–24 December</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#1d2433; --muted:#5b6478; --bg:#f6f3ee; --card:#ffffff;
+    --navy:#14213d; --gold:#c9a227; --teal:#2a7f7a; --line:#e6e0d6;
+    --big:#c2410c; --easy:#2a7f7a;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.5}
+  header{
+    background:radial-gradient(ellipse at top right,#233a6b 0%,var(--navy) 60%);
+    color:#fff;padding:56px 20px 72px;text-align:center;position:relative;overflow:hidden
+  }
+  header::before{
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background-image:radial-gradient(2px 2px at 20% 30%,#fff9 50%,transparent 51%),
+      radial-gradient(1.5px 1.5px at 70% 20%,#fff8 50%,transparent 51%),
+      radial-gradient(2px 2px at 85% 60%,#fff6 50%,transparent 51%),
+      radial-gradient(1.5px 1.5px at 35% 75%,#fff7 50%,transparent 51%),
+      radial-gradient(1px 1px at 55% 45%,#fff9 50%,transparent 51%),
+      radial-gradient(1.5px 1.5px at 10% 80%,#fff6 50%,transparent 51%);
+  }
+  .eyebrow{letter-spacing:.18em;text-transform:uppercase;font-size:.75rem;color:var(--gold);font-weight:600}
+  h1{font-family:Fraunces,serif;font-weight:700;font-size:clamp(2.1rem,6vw,3.4rem);margin:.3em 0 .2em;line-height:1.1}
+  header p{margin:0 auto;max-width:520px;color:#d6dcea}
+  main{max-width:820px;margin:-40px auto 0;padding:0 16px 48px;position:relative}
+  nav.days{
+    display:flex;gap:8px;overflow-x:auto;padding:10px;background:var(--card);
+    border-radius:14px;box-shadow:0 6px 24px #14213d1a;position:sticky;top:8px;z-index:5;scrollbar-width:none
+  }
+  nav.days::-webkit-scrollbar{display:none}
+  nav.days a{
+    flex:0 0 auto;text-decoration:none;color:var(--ink);border:1px solid var(--line);
+    border-radius:10px;padding:6px 12px;text-align:center;font-size:.8rem;min-width:62px
+  }
+  nav.days a b{display:block;font-family:Fraunces,serif;font-size:1.15rem}
+  nav.days a.today{background:var(--navy);color:#fff;border-color:var(--navy)}
+  section.day{background:var(--card);border-radius:16px;margin-top:20px;padding:22px 22px 10px;box-shadow:0 2px 10px #14213d0d;scroll-margin-top:96px}
+  .dayhead{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:6px}
+  .dayhead h2{font-family:Fraunces,serif;margin:0;font-size:1.5rem}
+  .dayhead .date{color:var(--muted);font-size:.9rem}
+  .tag{font-size:.7rem;font-weight:600;text-transform:uppercase;letter-spacing:.08em;padding:3px 9px;border-radius:99px}
+  .tag.big{background:#fde8dc;color:var(--big)}
+  .tag.easy{background:#dcf0ee;color:var(--easy)}
+  ol.stops{list-style:none;margin:0;padding:0}
+  ol.stops li{display:grid;grid-template-columns:92px 1fr;gap:14px;padding:12px 0;border-bottom:1px dashed var(--line)}
+  ol.stops li:last-child{border-bottom:0}
+  .time{font-weight:600;color:var(--teal);font-size:.88rem;padding-top:2px}
+  .what{font-weight:600}
+  .note{color:var(--muted);font-size:.9rem}
+  .book{display:inline-block;margin-top:4px;font-size:.78rem;font-weight:600;color:var(--big);text-decoration:none;border-bottom:1px solid currentColor}
+  .panel{background:var(--navy);color:#fff;border-radius:16px;padding:22px;margin-top:28px}
+  .panel h3{font-family:Fraunces,serif;margin:0 0 10px;font-size:1.3rem;color:var(--gold)}
+  .panel ul{margin:0;padding-left:18px}
+  .panel li{margin:6px 0}
+  .panel a{color:#fff}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+  .mini{background:var(--card);border-radius:16px;padding:18px 20px;box-shadow:0 2px 10px #14213d0d}
+  .mini h3{font-family:Fraunces,serif;margin:0 0 8px;font-size:1.1rem}
+  .mini ul{margin:0;padding-left:18px;color:var(--muted);font-size:.92rem}
+  footer{text-align:center;color:var(--muted);font-size:.85rem;padding:10px 16px 40px}
+  @media (max-width:560px){
+    ol.stops li{grid-template-columns:1fr;gap:2px}
+    .grid2{grid-template-columns:1fr}
+    section.day{padding:18px 16px 6px}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="eyebrow">Family winter week · London</div>
+  <h1>Our Winter Week</h1>
+  <p>Friday 18 to Thursday 24 December. Big days and lazy days, with plenty of time together.</p>
+</header>
+
+<main>
+  <nav class="days" aria-label="Jump to day">
+    <a href="#d18" data-date="2026-12-18">Fri<b>18</b></a>
+    <a href="#d19" data-date="2026-12-19">Sat<b>19</b></a>
+    <a href="#d20" data-date="2026-12-20">Sun<b>20</b></a>
+    <a href="#d21" data-date="2026-12-21">Mon<b>21</b></a>
+    <a href="#d22" data-date="2026-12-22">Tue<b>22</b></a>
+    <a href="#d23" data-date="2026-12-23">Wed<b>23</b></a>
+    <a href="#d24" data-date="2026-12-24">Thu<b>24</b></a>
+  </nav>
+
+  <section class="day" id="d18">
+    <div class="dayhead"><h2>Holidays begin</h2><span class="date">Friday 18 Dec · evening</span><span class="tag easy">Easy</span></div>
+    <ol class="stops">
+      <li><div class="time">7:00 pm</div><div><div class="what">Dinner on Green Lanes</div><div class="note">A Turkish grill in Harringay to kick things off.</div></div></li>
+      <li><div class="time">9:00 pm</div><div><div class="what">Family film night</div><div class="note">Hot chocolate and a film everyone agrees on (good luck!).</div></div></li>
+    </ol>
+  </section>
+
+  <section class="day" id="d19">
+    <div class="dayhead"><h2>Skating on the hill</h2><span class="date">Saturday 19 Dec</span><span class="tag easy">Local</span></div>
+    <ol class="stops">
+      <li><div class="time">9:30 am</div><div><div class="what">Slow breakfast at home</div><div class="note">A proper lie-in after the end of term.</div></div></li>
+      <li><div class="time">1:00 pm</div><div><div class="what">Alexandra Palace ice rink</div><div class="note">Festive skating session, about 15 minutes from home.</div><a class="book" href="https://www.alexandrapalace.com/" target="_blank" rel="noopener">Book skating ↗</a></div></li>
+      <li><div class="time">3:45 pm</div><div><div class="what">Ally Pally viewpoint at sunset</div><div class="note">Views across the London skyline before it gets dark.</div></div></li>
+      <li><div class="time">6:30 pm</div><div><div class="what">Board games and a takeaway</div><div class="note">An easy evening in.</div></div></li>
+    </ol>
+  </section>
+
+  <section class="day" id="d20">
+    <div class="dayhead"><h2>Rest &amp; recharge</h2><span class="date">Sunday 20 Dec</span><span class="tag easy">Easy</span></div>
+    <ol class="stops">
+      <li><div class="time">10:30 am</div><div><div class="what">Trent Park winter walk</div><div class="note">A gentle loop with a café stop, at an easy pace for Nani.</div></div></li>
+      <li><div class="time">1:00 pm</div><div><div class="what">Lunch at home</div></div></li>
+      <li><div class="time">Afternoon</div><div><div class="what">Downtime</div><div class="note">Books, naps and games, to recharge before the big days.</div></div></li>
+      <li><div class="time">After Maghrib</div><div><div class="what">Family halaqa &amp; story time</div><div class="note">A short reminder, then the kids pick the topic.</div></div></li>
+    </ol>
+  </section>
+
+  <section class="day" id="d21">
+    <div class="dayhead"><h2>Hogwarts in the Snow</h2><span class="date">Monday 21 Dec</span><span class="tag big">Big day</span></div>
+    <ol class="stops">
+      <li><div class="time">10:30 am</div><div><div class="what">Harry Potter Studio Tour, Leavesden</div><div class="note">The sets are dressed for winter. It's about a 40-minute drive via the M25. Allow 3–4 hours.</div><a class="book" href="https://www.wbstudiotour.co.uk/" target="_blank" rel="noopener">Book tickets ↗</a></div></li>
+      <li><div class="time">1:00 pm</div><div><div class="what">Lunch at the Studio</div><div class="note">Or bring a packed lunch, because food on site is pricey.</div></div></li>
+      <li><div class="time">6:00 pm</div><div><div class="what">Dinner out in Watford, or home</div></div></li>
+    </ol>
+  </section>
+
+  <section class="day" id="d22">
+    <div class="dayhead"><h2>Museums &amp; Winter Wonderland</h2><span class="date">Tuesday 22 Dec</span><span class="tag big">Big day</span></div>
+    <ol class="stops">
+      <li><div class="time">10:00 am</div><div><div class="what">Natural History Museum</div><div class="note">It's free. Book a slot and arrive early to beat the queues.</div><a class="book" href="https://www.nhm.ac.uk/" target="_blank" rel="noopener">Book free slot ↗</a></div></li>
+      <li><div class="time">12:30 pm</div><div><div class="what">Science Museum</div><div class="note">It's right next door. Wonderlab is brilliant for the youngest.</div></div></li>
+      <li><div class="time">2:30 pm</div><div><div class="what">Halal lunch on Edgware Road</div><div class="note">Lebanese food on the way to Hyde Park.</div></div></li>
+      <li><div class="time">4:00 pm</div><div><div class="what">Hyde Park Winter Wonderland</div><div class="note">It's at its best after dark with the lights on. You must pre-book an entry slot.</div><a class="book" href="https://hydeparkwinterwonderland.com/" target="_blank" rel="noopener">Book entry ↗</a></div></li>
+    </ol>
+  </section>
+
+  <section class="day" id="d23">
+    <div class="dayhead"><h2>Lights at Kew</h2><span class="date">Wednesday 23 Dec</span><span class="tag big">Evening out</span></div>
+    <ol class="stops">
+      <li><div class="time">Morning</div><div><div class="what">Lazy morning</div><div class="note">Sleep in after a late night.</div></div></li>
+      <li><div class="time">1:30 pm</div><div><div class="what">Bowling or cinema</div><div class="note">An indoor plan in case it's cold or wet.</div></div></li>
+      <li><div class="time">5:00 pm</div><div><div class="what">Christmas at Kew light trail</div><div class="note">Allow about 2 hours to walk the trail and wrap up warm. Tickets sell out fast.</div><a class="book" href="https://www.kew.org/kew-gardens/whats-on/christmas" target="_blank" rel="noopener">Book tickets ↗</a></div></li>
+    </ol>
+  </section>
+
+  <section class="day" id="d24">
+    <div class="dayhead"><h2>City views &amp; home</h2><span class="date">Thursday 24 Dec</span><span class="tag easy">Half day</span></div>
+    <ol class="stops">
+      <li><div class="time">10:00 am</div><div><div class="what">Sky Garden</div><div class="note">It's free, but you have to book ahead. Great views over the City.</div><a class="book" href="https://skygarden.london/" target="_blank" rel="noopener">Book free slot ↗</a></div></li>
+      <li><div class="time">11:30 am</div><div><div class="what">South Bank &amp; Tower Bridge walk</div><div class="note">A riverside stroll and a light lunch.</div></div></li>
+      <li><div class="time">3:00 pm</div><div><div class="what">Head home early</div><div class="note">Christmas Eve means early closing and busy trains.</div></div></li>
+      <li><div class="time">7:00 pm</div><div><div class="what">Family dinner at home</div><div class="note">Cook together, and everyone shares their best moment of the week.</div></div></li>
+    </ol>
+  </section>
+
+  <div class="panel">
+    <h3>Book before you go</h3>
+    <ul>
+      <li><a href="https://www.kew.org/kew-gardens/whats-on/christmas" target="_blank" rel="noopener">Christmas at Kew</a>: Wed 23, evening slot</li>
+      <li><a href="https://www.wbstudiotour.co.uk/" target="_blank" rel="noopener">Harry Potter Studio Tour</a>: Mon 21, morning tour</li>
+      <li><a href="https://hydeparkwinterwonderland.com/" target="_blank" rel="noopener">Winter Wonderland</a>: Tue 22, around 4 pm entry</li>
+      <li><a href="https://www.alexandrapalace.com/" target="_blank" rel="noopener">Ally Pally skating</a>: Sat 19, early afternoon</li>
+      <li><a href="https://skygarden.london/" target="_blank" rel="noopener">Sky Garden</a>: Thu 24, 10 am (free)</li>
+    </ul>
+  </div>
+
+  <div class="grid2">
+    <div class="mini">
+      <h3>Pack every day</h3>
+      <ul>
+        <li>Hats, gloves &amp; warm layers</li>
+        <li>Water bottles &amp; snacks</li>
+        <li>Phone charger / power bank</li>
+        <li>Oyster or contactless cards</li>
+      </ul>
+    </div>
+    <div class="mini">
+      <h3>Good to know</h3>
+      <ul>
+        <li>Bring Nani's wheelchair on the big walking days</li>
+        <li>Ask about carer tickets when booking</li>
+        <li>Plan around salah times when you're out</li>
+        <li>Most places close on Christmas Day</li>
+      </ul>
+    </div>
+  </div>
+</main>
+
+<footer>Made with love for the family · Winter 2026</footer>
+
+<script>
+  // Highlight today's tab if it falls within the week
+  try{
+    const d=new Date(), iso=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+    document.querySelectorAll('nav.days a').forEach(a=>{ if(a.dataset.date===iso) a.classList.add('today'); });
+  }catch(e){}
+</script>
+</body>
+</html>
